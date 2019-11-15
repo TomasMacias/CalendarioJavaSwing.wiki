@@ -1,1 +1,1 @@
-# Eliminación de aviso
+# Eliminación de aviso.
