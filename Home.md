@@ -9,9 +9,9 @@ A la hora de iniciarlo su vista es:
 
 Indicando con color _RGB(3, 151, 211)_ el día actual en el qué nos encontramos.
 ### Diferentes opciones que podemos encontrar:
-+ [Agregar nota](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Agregar-nota)
-+ [Leer nota](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Leer-nota)
-+ [Borrar nota]
++ [Agregar aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Agregar-nota)
++ [Leer aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Leer-nota)
++ [Eliminar aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Eliminar-aviso)
 + [Recordatorio de aviso]
-+ [Modificación de nota]
++ [Modificación de aviso]
 
