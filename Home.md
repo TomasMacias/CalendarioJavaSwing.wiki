@@ -12,6 +12,6 @@ Indicando con color _RGB(3, 151, 211)_ el día actual en el qué nos encontramos
 + [Agregar aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Agregar-nota)
 + [Leer aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Leer-nota)
 + [Eliminar aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Eliminar-aviso)
-+ [Recordatorio de aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Recordatorio-de-aviso)
-+ [Modificación de aviso]
++ [Recordar aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Recordatorio-de-aviso)
++ [Modificar aviso](https://github.com/TomasMacias/CalendarioJavaSwing/wiki/Modificar-aviso)
 
